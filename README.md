@@ -1,4 +1,4 @@
-# Vali Trading Journal
+# Trading Journal
 
 A local paper-trading journal with a German interface. Record a trade idea, attach charts, log partial exits and review the outcome against your own rules. A fresh installation starts empty.
 
